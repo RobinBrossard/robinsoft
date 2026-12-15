@@ -49,7 +49,7 @@ Q: Why does the image quality seem lower than the original? A: On legacy devices
 
 Support & Privacy
 Data Safety: We do not read or collect your documents. Only media files in selected directories are indexed.
-Need Help? Contact our support team at robinsoft.test01@gmail.com.
+Need Help? Contact our support team at robinsoft.supportteam@gmail.com.
 
 Version 1.0 | © 2026 CloudMediaPlayer Team
 

@@ -16,4 +16,4 @@ This software utilizes various open-source libraries and components to enhance f
 CloudMediaPlayer 2025 acts solely as a tool for playing and managing media. We do not claim ownership of any media files (photos, videos, audio, documents) accessed, streamed, or synchronized through this application. All files stored on your local device or linked cloud storage accounts remain your sole property and responsibility.
 5. Contact Us
 We respect the intellectual property rights of others. If you believe that any content or material within this application infringes upon your copyright or trademark rights, please contact us immediately for resolution.
-Email: robinsoft.test01@gmail.com
+Email: robinsoft.supportteam@gmail.com
